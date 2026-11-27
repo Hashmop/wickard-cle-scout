@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wickard-mission",
+    "title": "Wickard.ai Educational Mission & Independence",
+    "category": "about",
+    "source_url": "https://wickard.ai",
+    "content": "Wickard (Wickard.ai / Wickard Education) is an independent legal AI education, training, and consulting organization founded by Oliver Roberts, Adjunct Professor at WashU Law and Case Western Reserve University School of Law and Co-Director of the WashU Law AI Collaborative. Wickard does not sell AI software tools; its focus is strictly educational, helping lawyers, judges, corporate counsel, and law schools understand how AI works, evaluate vendor risks, and navigate regulatory and ethical obligations."
+  },
+  {
+    "id": "wickard-cle-ethics-hallucinations",
+    "title": "CLE Pillar: AI Ethics, Competence & Citation Verification",
+    "category": "cle_pillar",
+    "source_url": "https://wickard.ai",
+    "content": "Core Wickard CLE curriculum addresses ABA Model Rules of Professional Conduct (Rule 1.1 competence, Rule 3.3 candor toward the tribunal, Rule 5.3 supervision of nonlawyer assistance), mitigating generative AI hallucinations, verifying court citations and case authorities, and practical legal AI vendor vetting frameworks."
+  },
+  {
+    "id": "wickard-cle-ai-preemption",
+    "title": "CLE Pillar: Federal Preemption & Emerging AI Regulation",
+    "category": "cle_pillar",
+    "source_url": "https://wickard.ai",
+    "content": "Through initiatives such as the WashU Law AI Collaborative, Wickard programs examine evolving AI governance, including federal preemption of state AI statutes, state-by-state algorithmic bias and privacy compliance, agency rulemaking, and regulatory risk management for counsel advising enterprise technology clients."
+  },
+  {
+    "id": "wickard-cle-ai-infrastructure",
+    "title": "CLE Pillar: AI Infrastructure, Energy, Data Centers & Environmental Law",
+    "category": "cle_pillar",
+    "source_url": "https://wickardeducation.com",
+    "content": "Wickard CLE sessions also explore the real-world infrastructure behind AI: data center siting, power grid and water regulation, environmental compliance, municipal zoning disputes, and commercial contracting and litigation risks around compute and energy buildouts."
+  },
+  {
+    "id": "wickard-cle-digital-ethics",
+    "title": "CLE Pillar: Digital Legal Marketing & Multi-Jurisdictional Practice",
+    "category": "cle_pillar",
+    "source_url": "https://wickardeducation.com",
+    "content": "Accredited ethics programs cover multi-jurisdictional remote law practice, ABA Model Rules on legal advertising, social media commentary, online client reviews, and confidentiality risks when lawyers discuss cases or deploy AI tools online."
+  },
+  {
+    "id": "wickard-cle-litigation-ediscovery",
+    "title": "CLE Pillar: AI in Litigation, E-Discovery & Evidence Authentication",
+    "category": "cle_pillar",
+    "source_url": "https://wickard.ai",
+    "content": "Practice-focused workshops address generative AI in e-discovery and document review workflows, evidentiary authentication of synthetic media and deepfakes, judicial standing orders on AI disclosure, and defending or challenging AI-assisted work product."
+  },
+  {
+    "id": "wickard-speaker-rubric",
+    "title": "Speaker Selection & Invitation Tone Guidelines",
+    "category": "outreach_rubric",
+    "source_url": "https://wickard.ai",
+    "content": "Ideal Wickard CLE speakers are active U.S. attorneys (partners, counsel, general counsel, regulators, or clinical/adjunct legal practitioners) who have published an insightful client alert, law review commentary, bar article, or spoken on a timely panel within recent weeks. Invitations from Oliver Roberts should be concise (140-210 words), peer-to-peer rather than salesy, reference a specific concrete argument or regulatory issue from the attorney's work, propose a focused 45-to-60 minute accredited CLE session title with 2-3 practical takeaways, and note low-friction scheduling."
+  }
+]

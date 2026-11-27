@@ -1,0 +1,34 @@
+name: Weekly Wickard CLE Speaker Scout
+
+on:
+  schedule:
+    # Runs every Monday at 09:00 UTC
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run weekly CLE scout
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          HUNTER_API_KEY: ${{ secrets.HUNTER_API_KEY }}
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
+          COURTLISTENER_API_TOKEN: ${{ secrets.COURTLISTENER_API_TOKEN }}
+        run: |
+          python -m backend.scheduler \
+            --practice "AI Regulation & Legal Ethics" \
+            --limit 3 \
+            --out data/weekly_runs/latest.json \
+            --webhook "${{ secrets.APPS_SCRIPT_WEBHOOK_URL }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weekly-cle-candidates
+          path: data/weekly_runs/latest.json

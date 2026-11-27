@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+data/weekly_runs/
+.vercel/
+*.egg-info/
+.DS_Store
